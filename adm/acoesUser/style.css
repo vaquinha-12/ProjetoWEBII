@@ -1,0 +1,76 @@
+/* ---------------------- RESET ---------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fff3e4;
+    padding-bottom: 40px;
+}
+
+/* ---------------------- TÍTULO ---------------------- */
+h1 {
+    text-align: center;
+    color: #FF9F2E;
+    margin: 30px 0;
+    font-size: 28px;
+}
+
+/* ---------------------- FORMULÁRIO ---------------------- */
+form {
+    width: 90%;
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.12);
+}
+
+label {
+    font-weight: bold;
+    color: #444;
+    display: block;
+    margin-bottom: 6px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #FF9F2E;
+    border-radius: 6px;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+input:focus {
+    border-color: #e68620;
+    outline: none;
+}
+
+/* ---------------------- BOTÃO ---------------------- */
+input[type="submit"] {
+    width: 100%;
+    background: #FF9F2E;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+input[type="submit"]:hover {
+    background: #e68620;
+}
+
+/* ---------------------- MENSAGENS ---------------------- */
+p {
+    text-align: center;
+    color: red;
+    margin-bottom: 15px;
+}
