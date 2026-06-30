@@ -32,7 +32,11 @@ include '../conexao/conection.php';
     <input type="password" name="senha" required>
 
     <label>Telefone</label>
+<<<<<<< HEAD
     <input type="tel" name="numero" required>
+=======
+    <input type="tel" name="numero" pattern="[0-9]{11}" title="Digite 11 números (DDD + telefone)" required>
+>>>>>>> projeto-atualizado
 
     <input type="submit" value="Enviar">
 
@@ -52,6 +56,17 @@ include '../conexao/conection.php';
         $senha = $_POST['senha'];
         $telefone = $_POST['numero'];
 
+<<<<<<< HEAD
+=======
+        if (!preg_match('/^[0-9]{11}$/', $telefone)) { //validação de TELEFONE
+            die("Telefone inválido.");
+        }
+
+        if (count(array_unique(str_split($telefone))) == 1) { //verifica se os 11 numeros são iguais
+            die("Telefone inválido.");
+        }
+
+>>>>>>> projeto-atualizado
         // Insere com prepared statement
         $stmt = $conn->prepare('INSERT INTO cliente (nome, email, senha, telefone) VALUES (?, ?, ?, ?)');
         $stmt->bind_param('ssss', $nome, $email, $senha, $telefone);

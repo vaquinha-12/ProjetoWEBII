@@ -39,7 +39,11 @@ if (!$id) {
 
 <nav id="nav">
     <ul>
+<<<<<<< HEAD
         <li><a href="index.php">Compras</a></li>
+=======
+        <li><a href="catalago.php">Compras</a></li>
+>>>>>>> projeto-atualizado
         <li><a href="carinho.php">Carrinho</a></li>
         <li><a href="#">Você está aqui</a></li>
         <li><a href="../login/logout.php">Sair</a></li>

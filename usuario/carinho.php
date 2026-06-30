@@ -142,7 +142,11 @@ if (isset($_GET['limpar'])) {
 
 <nav id="nav">
     <ul>
+<<<<<<< HEAD
         <li><a href="index.php">Início</a></li>
+=======
+        <li><a href="catalago.php">Início</a></li>
+>>>>>>> projeto-atualizado
         <li><a href="#">Você Está aqui</a></li>
         <li><a href="meusDados.php">Meus Dados</a></li>
         <li><a href="../login/logout.php">Sair</a></li>
