@@ -1,0 +1,99 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#ff9f2e,#ff7b00);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+form{
+    background:white;
+    width:400px;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+}
+
+h2{
+    text-align:center;
+    color:#ff7b00;
+    margin-bottom:30px;
+    font-size:32px;
+}
+
+.campo{
+    margin-bottom:20px;
+}
+
+label{
+    display:block;
+    margin-bottom:8px;
+    color:#444;
+    font-weight:600;
+}
+
+input{
+    width:100%;
+    padding:14px;
+    border:2px solid #ffd1a3;
+    border-radius:10px;
+    font-size:15px;
+    transition:.3s;
+}
+
+input:focus{
+    outline:none;
+    border-color:#ff7b00;
+    box-shadow:0 0 10px rgba(255,123,0,.2);
+}
+
+button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#ff7b00;
+    color:white;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#e96d00;
+    transform:translateY(-2px);
+}
+
+.separador{
+    height:1px;
+    background:#eee;
+    margin:25px 0;
+}
+
+h3{
+    text-align:center;
+    color:#666;
+    margin-bottom:15px;
+}
+
+.btn{
+    background:#28a745;
+}
+
+.btn:hover{
+    background:#218838;
+}
+
+p{
+    text-align:center;
+    margin-bottom:15px;
+    font-weight:bold;
+}

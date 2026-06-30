@@ -1,0 +1,259 @@
+/*RESET*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#ffb347,#ff8c00);
+    min-height:100vh;
+    padding:40px 20px;
+}
+
+/*NAV*/
+nav {
+    background: #FF9F2E;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+nav a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+nav a:hover,
+nav a:focus {
+    background: #e68620;
+    text-decoration: none;
+}
+
+
+/*TITULOS */
+h1, h2 {
+    text-align: center;
+    color: black;
+    margin-bottom: 25px;
+}
+
+/*FORMULARIOS*/
+form {
+    width: 90%;
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 2px solid #FF9F2E;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #e68620;
+}
+
+/*BOTOES */
+button, input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background: #FF9F2E;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background: #e68620;
+}
+/* LISTA DE PRODUTOS */
+.produtos-lista {
+    list-style: none;
+    width: 95%;
+    max-width: 400px;
+    margin: auto;
+    padding: 0;
+}
+
+.produtos-lista li {
+    padding: 20px;
+    margin-bottom: 20px;
+    background: #fff8ee;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.produtos-lista img {
+    width: 200px;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    display: block;
+}
+
+#deletar {
+    margin-left: 10px;
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    padding: 3px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+#deletar:hover {
+    background-color: darkred;
+}
+
+#editar {
+    margin-left: 10px;
+    background-color: green;
+    color: white;
+    font-weight: bold;
+    padding: 3px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+#editar:hover {
+    background-color: darkgreen;
+}
+
+
+
+/*TABELAS*/
+table {
+    width: 95%;
+    max-width: 900px;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+table th {
+    background: #FF9F2E;
+    color: white;
+    padding: 10px;
+}
+
+table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+table tr:nth-child(even) {
+    background: #fff7ec;
+}
+
+a {
+    color: #e68620;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/*MENSAGENS*/
+p {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/*produtos*/
+.produtos-grid{
+    width:95%;
+    margin:30px auto;
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:20px;
+}
+
+.produto-card{
+    background:white;
+    border-radius:15px;
+    padding:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,.12);
+    text-align:center;
+    transition:.3s;
+}
+
+.produto-card:hover{
+    transform:translateY(-5px);
+}
+
+.produto-card img{
+    width:140px;
+    height:140px;
+    object-fit:cover;
+    border-radius:10px;
+    display:block;
+    margin:0 auto 10px;
+}
+
+.produto-card strong{
+    display:block;
+    margin-bottom:8px;
+}
+
+.produto-card form{
+    background:none;
+    box-shadow:none;
+    padding:0;
+    margin:0;
+    max-width:none;
+}
+
+.produto-card button{
+    width:100%;
+    margin-top:10px;
+}
+
+/* Responsividade */
+
+@media (max-width:1000px){
+    .produtos-grid{
+        grid-template-columns:repeat(3,1fr);
+    }
+}
+
+@media (max-width:700px){
+    .produtos-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media (max-width:500px){
+    .produtos-grid{
+        grid-template-columns:1fr;
+    }
+}
